@@ -1,20 +1,28 @@
-/* colors
-227C9D = #227C9D
-FFCB77 = #FFCB77
-FEF9EF = #FEF9EF
-FE6D73 = #FE6D73
-*/
+:root{
+--cerulean: #227C9D;
+--apricot: #FFCB77;
+--softwhite: #FEF9EF;
+--softred: #FE6D73;
+}
+
+img{
+    display: block;
+    margin: auto;
+    max-width: 100%;
+    height: auto
+}
 
 body {
     margin: 0;
+    background: var(--apricot);
+    line-height: 1.6;
     font-family: Arial, sans-serif;
-    background: #FEF9EF;
-    color: #227C9D;
+    /* color: var(--softwhite); */
 }
 
 header {
-    background: #227C9D;
-    color: #FEF9EF;
+    background: var(--cerulean);
+    color: var(--softwhite);
     padding: 20px;
     text-align: center;
 }
@@ -29,17 +37,17 @@ nav ul {
 }
 
 nav a {
-    color: #FFCB77;
+    color: var(--apricot);
     text-decoration: none;
     font-weight: bold;
 }
 
 nav a:hover {
-    color: #FE6D73;
+    color: var(--softred);
 }
 
 main div {
-    background: #FFCB77;
+    background: var(--softwhite);
     margin: 20px auto;
     padding: 15px;
     width: 80%;
@@ -48,13 +56,25 @@ main div {
 
 h3 {
     margin-top: 0;
-    color: #FE6D73;
+    color: var(--softred);
+}
+ul{
+    text-decoration: none;
 }
 
 a {
-    color: #227C9D;
+    color: var(--cerulean);
 }
 
 a:hover {
-    color: #FE6D73;
+    color: var(--softred);
+}
+nav li:nth-child(1) { animation-delay: 0.1s; }
+nav li:nth-child(2) { animation-delay: 0.2s; }
+nav li:nth-child(3) { animation-delay: 0.3s; }
+nav li:nth-child(4) { animation-delay: 0.4s; }
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
 }
